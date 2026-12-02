@@ -1,65 +1,121 @@
-<!-- Profile README for Aboumansour111 -->
+<!--
+  GitHub Profile README
+  Repository: https://github.com/Aboumansour111/Aboumansour111
+-->
 
 <div align="center">
 
-# Aboumansour111
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Flutter+%26+Android+Developer;Python+%26+Backend+Automation;Linux+%26+Networking+Enthusiast;Turning+ideas+into+useful+software" alt="Typing introduction" />
 
-### Software Developer | Flutter & Android | Python | Backend & Automation
+  <br/>
 
-I build practical software products, with an interest in mobile development, backend systems, automation, and Linux-based infrastructure.
+  <a href="https://github.com/Aboumansour111">
+    <img src="https://img.shields.io/badge/GitHub-Aboumansour111-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
+  </a>
+  <a href="https://github.com/Aboumansour111?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-Projects-2563EB?style=for-the-badge&logo=git&logoColor=white" alt="Explore projects"/>
+  </a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Aboumansour111-181717?style=for-the-badge&logo=github)](https://github.com/Aboumansour111?tab=repositories)
+  <br/><br/>
+
+  *Building practical applications, backend tools, and automation workflows.*
 
 </div>
 
 ---
 
-## About
+## About Me
 
-I enjoy taking ideas from concept to working software. My current focus is on building useful Android applications with Flutter, developing Python-based tools and automation, and improving my backend and systems engineering skills.
+I'm a software developer focused on building useful, maintainable products. I enjoy working across the application stack—from Flutter-based Android apps to Python automation and Linux-based services.
 
-- **Mobile development:** Flutter, Dart, Android, Kotlin
+- **Mobile:** Flutter, Dart, Android, Kotlin
 - **Backend & automation:** Python, REST APIs, scripting, data processing
-- **Databases:** SQL and local data persistence
-- **Systems & networking:** Linux, VPS administration, networking fundamentals
-- **Engineering workflow:** Git, GitHub, CI/CD, automated Android builds
+- **Data:** SQL, local persistence, structured data
+- **Systems:** Linux, VPS administration, networking fundamentals
+- **Workflow:** Git, GitHub, CI/CD, automated Android builds
+
+I value practical engineering, clear project structure, and learning by shipping real projects.
 
 ## Featured Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| [VPN13](https://github.com/Aboumansour111/VPN13) | Android VPN client with server configuration management and connection controls | Flutter · Dart · Android |
-| [Taraz](https://github.com/Aboumansour111/taraz) | Persian personal-finance app for tracking income, expenses, and balances | Flutter · Dart |
-| [Factorchi](https://github.com/Aboumansour111/factorchi) | Persian invoicing app for managing customers, products, and PDF invoices | Flutter · Dart |
-| [Linkino](https://github.com/Aboumansour111/linkino) | Link shortener app with QR-code generation and local link history | Flutter · Dart |
-| [Mafatih](https://github.com/Aboumansour111/mafatih) | Arabic and Persian religious-content application | Flutter · Dart |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔐 <a href="https://github.com/Aboumansour111/VPN13">VPN13</a></h3>
+      <p>An Android VPN client focused on server configuration, connection management, and a streamlined mobile experience.</p>
+      <sub><b>Flutter · Dart · Android · Xray</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 <a href="https://github.com/Aboumansour111/taraz">Taraz</a></h3>
+      <p>A Persian personal-finance app for tracking income, expenses, transactions, and balances with local data storage.</p>
+      <sub><b>Flutter · Dart · Material 3</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧾 <a href="https://github.com/Aboumansour111/factorchi">Factorchi</a></h3>
+      <p>A Persian invoicing app for managing customers, products, services, and printable PDF invoices.</p>
+      <sub><b>Flutter · Dart · PDF</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔗 <a href="https://github.com/Aboumansour111/linkino">Linkino</a></h3>
+      <p>A link utility app with URL shortening, QR-code generation, and locally stored link history.</p>
+      <sub><b>Flutter · Dart · REST API</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📖 <a href="https://github.com/Aboumansour111/mafatih">Mafatih</a></h3>
+      <p>A mobile application for Arabic and Persian religious content, supplications, and related resources.</p>
+      <sub><b>Flutter · Dart · Android</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🐍 <a href="https://github.com/Aboumansour111/Bourse_bot">Bourse Bot</a></h3>
+      <p>A Python project exploring market-data workflows, symbol analysis, and automation.</p>
+      <sub><b>Python · SQL · Automation</b></sub>
+    </td>
+  </tr>
+</table>
 
-## Technologies
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</p>
-
-## GitHub Activity
+## Tech Stack
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Aboumansour111&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aboumansour111&layout=compact&hide_border=true" alt="Most used languages" />
+### Languages & Frameworks
 
+<img src="https://skillicons.dev/icons?i=python,dart,flutter,kotlin,html,js" alt="Languages and frameworks"/>
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=linux,bash,git,github,androidstudio,vscode" alt="Tools and platforms"/>
+
+</div>
+
+## GitHub Statistics
+
+<div align="center">
+
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Aboumansour111&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aboumansour111&layout=compact&langs_count=8&hide_border=true&theme=transparent" alt="Most used languages"/>
+
+  <br/>
+
+  <img width="70%" src="https://streak-stats.demolab.com?user=Aboumansour111&hide_border=true&theme=transparent" alt="GitHub contribution streak"/>
+
+</div>
+
+## Contribution Activity
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aboumansour111&bg_color=00000000&color=64748b&line=38bdf8&point=2563eb&area=true&hide_border=true" alt="GitHub contribution activity"/>
 </div>
 
 ---
 
 <div align="center">
 
-*Learning continuously. Building thoughtfully. Improving with every project.*
+  **Open to building, learning, and collaborating on meaningful software.**
+
+  <sub>Thanks for visiting my profile.</sub>
 
 </div>
