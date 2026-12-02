@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:0F172A,50:12304A,100:0E7490&text=Aboumansour111&fontColor=F8FAFC&fontSize=46&fontAlignY=42&desc=Mobile%20Development%20%E2%80%A2%20Software%20Engineering%20%E2%80%A2%20Automation&descAlignY=68&descSize=15" width="100%" alt="Aboumansour111 profile banner" />
+  <img src="assets/profile-banner.svg" width="100%" alt="Aboumansour111 custom developer banner" />
 
   <p>
     <a href="https://github.com/Aboumansour111?tab=repositories">
